@@ -1,24 +1,29 @@
 import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+import MyButton from './MyButton'; // Import our custom button
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
+    <div style={{ padding: '20px' }}>
+      <h1>Hello React + TypeScript!</h1>
+
+      {/* First button (enabled) */}
+      <MyButton title="Click Me" />
+
+      {/* Second button (disabled) */}
+      <MyButton title="Disabled Button" disabled={true} />
+
+      {/* Example link */}
+      <p>
+        Learn more about React here:{' '}
         <a
           className="App-link"
           href="https://reactjs.org"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Learn React
+          React Official Docs
         </a>
-      </header>
+      </p>
     </div>
   );
 }
